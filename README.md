@@ -1,5 +1,9 @@
 # GraphQL-API runtime on top of PouchDB
 
+> **Status (November 2026):** This project has not been updated since April 2020 and is not under active development. It still shows how a GraphQL runtime on top of PouchDB can work, but expect no releases and no support for current dependency versions.
+>
+> Current material by the author, in German: the GraphQL article series on [mikebild.dev](https://www.mikebild.dev/de/blog/?thema=graphql), the background article on this project, [GraphQL-Pouch: lokale Daten mit Schema](https://www.mikebild.dev/de/blog/graphql-pouch-lokale-daten/), and the workshop [GraphQL vom Schema bis zur Produktion](https://workshops.mikebild.dev/w/graphql/onsite/) with [slides](https://slides.mikebild.dev/introduction-graphql.html) and [exercises](https://github.com/MikeBild/introduction-graphql).
+
 [![Build Status](https://travis-ci.org/MikeBild/graphql-pouch.svg?branch=master)](https://travis-ci.org/MikeBild/graphql-pouch)
 [![Package on npm](https://img.shields.io/npm/v/graphql-pouch.svg?style=flat)](https://www.npmjs.com/package/graphql-pouch)
 
